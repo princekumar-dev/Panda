@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+  <title id="title">CodeMind AI learning loop</title>
+  <desc id="desc">Learners add their materials, receive cited explanations, explore an interactive concept map, practice, see evidence-backed gaps, and follow a personalized next step. Coding tasks add an execution-grounded diagnose, teach, and independent verification loop.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#6A7772"/></marker>
+    <marker id="pineArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#173D35"/></marker>
+    <style>
+      .sans{font-family:"DM Sans",Arial,sans-serif}.serif{font-family:Georgia,"Times New Roman",serif}
+      .ink{fill:#36424A}.muted{fill:#64716D}.pine{fill:#173D35}.clay{fill:#91452F}
+      .label{font-size:10px;font-weight:700;letter-spacing:1px}.head{font-size:16px;font-weight:700}
+      .body{font-size:12px}.tiny{font-size:10px}
+      .box{fill:#FBFAF6;stroke:#D6D2C8;stroke-width:1.2}
+      .flow{fill:none;stroke:#6A7772;stroke-width:1.8;marker-end:url(#arrow)}
+      .loop{fill:none;stroke:#173D35;stroke-width:2;stroke-dasharray:6 5;marker-end:url(#pineArrow)}
+    </style>
+  </defs>
+  <rect width="1440" height="760" fill="#F3F0E7"/>
+  <text x="42" y="52" class="serif pine" font-size="31" font-weight="600">Learn from your material. Prove what you understand.</text>
+  <text x="42" y="81" class="sans ink" font-size="14">A shared concept profile connects explanation, visualization, practice, gap evidence, and the next step.</text>
+  <line x1="42" y1="104" x2="1398" y2="104" stroke="#D6D2C8"/>
+
+  <rect x="42" y="124" width="1356" height="48" rx="5" fill="#E9EFEA"/>
+  <text x="64" y="153" class="sans pine" font-size="12" font-weight="700">ONE PERSONAL TUTOR</text>
+  <text x="220" y="153" class="sans ink" font-size="12">One orchestrator · one learner profile · cited source evidence · a six-action ceiling per turn · model suggestions never set mastery</text>
+
+  <g>
+    <rect x="42" y="215" width="196" height="214" rx="6" class="box"/>
+    <text x="58" y="242" class="sans label pine">ADD MATERIAL</text>
+    <text x="58" y="276" class="sans head ink">Bring your sources</text>
+    <text x="58" y="304" class="sans body ink">Text, PDF, DOCX,</text>
+    <text x="58" y="322" class="sans body ink">slides, or image.</text>
+    <text x="58" y="351" class="sans body ink">OCR where needed;</text>
+    <text x="58" y="369" class="sans body ink">show extraction status.</text>
+    <text x="58" y="405" class="sans tiny muted">Source stays yours</text>
+  </g>
+  <g>
+    <rect x="268" y="215" width="196" height="214" rx="6" class="box"/>
+    <text x="284" y="242" class="sans label pine">UNDERSTAND</text>
+    <text x="284" y="276" class="sans head ink">Simplify + cite</text>
+    <text x="284" y="304" class="sans body ink">Plain-language idea,</text>
+    <text x="284" y="322" class="sans body ink">worked example, and</text>
+    <text x="284" y="340" class="sans body ink">one quick check.</text>
+    <text x="284" y="369" class="sans body ink">References link back</text>
+    <text x="284" y="387" class="sans body ink">to page or passage.</text>
+  </g>
+  <g>
+    <rect x="494" y="215" width="196" height="214" rx="6" class="box"/>
+    <text x="510" y="242" class="sans label pine">VISUALIZE</text>
+    <text x="510" y="276" class="sans head ink">Explore a concept map</text>
+    <text x="510" y="304" class="sans body ink">Pan, zoom, select,</text>
+    <text x="510" y="322" class="sans body ink">move nodes, add notes.</text>
+    <text x="510" y="351" class="sans body ink">Keep source references</text>
+    <text x="510" y="369" class="sans body ink">attached to concepts.</text>
+    <text x="510" y="405" class="sans tiny muted">Accessible text outline</text>
+  </g>
+  <g>
+    <rect x="720" y="215" width="196" height="214" rx="6" class="box"/>
+    <text x="736" y="242" class="sans label pine">PRACTICE</text>
+    <text x="736" y="276" class="sans head ink">Try a question or task</text>
+    <text x="736" y="304" class="sans body ink">Concept check or</text>
+    <text x="736" y="322" class="sans body ink">executable code task.</text>
+    <text x="736" y="351" class="sans body ink">Return correctness,</text>
+    <text x="736" y="369" class="sans body ink">reason, and evidence.</text>
+    <text x="736" y="405" class="sans tiny muted">Visible progress while running</text>
+  </g>
+  <g>
+    <rect x="946" y="215" width="196" height="214" rx="6" fill="#FBFAF6" stroke="#C56645" stroke-width="1.5"/>
+    <text x="962" y="242" class="sans label clay">EVALUATE</text>
+    <text x="962" y="276" class="sans head ink">Show knowledge gaps</text>
+    <text x="962" y="304" class="sans body ink">Use answers, hints,</text>
+    <text x="962" y="322" class="sans body ink">and independent solves.</text>
+    <text x="962" y="351" class="sans body ink">Explain the evidence;</text>
+    <text x="962" y="369" class="sans body ink">separate fact from guess.</text>
+    <text x="962" y="405" class="sans tiny clay">No mastery by encouragement</text>
+  </g>
+  <g>
+    <rect x="1172" y="215" width="226" height="214" rx="6" fill="#E9EFEA" stroke="#B8C9BE" stroke-width="1.2"/>
+    <text x="1188" y="242" class="sans label pine">PERSONALIZE</text>
+    <text x="1188" y="276" class="sans head ink">Choose what's next</text>
+    <text x="1188" y="304" class="sans body ink">Prerequisites, gaps,</text>
+    <text x="1188" y="322" class="sans body ink">and review timing</text>
+    <text x="1188" y="340" class="sans body ink">shape the path.</text>
+    <text x="1188" y="369" class="sans body ink">Show “Why this next?”</text>
+    <text x="1188" y="405" class="sans tiny pine">One profile across sessions</text>
+  </g>
+
+  <path d="M238 322 L264 322" class="flow"/>
+  <path d="M464 322 L490 322" class="flow"/>
+  <path d="M690 322 L716 322" class="flow"/>
+  <path d="M916 322 L942 322" class="flow"/>
+  <path d="M1142 322 L1168 322" class="flow"/>
+  <path d="M1284 432 L1284 470 L366 470 L366 433" class="loop"/>
+  <text x="625" y="459" class="sans tiny pine">Next session adapts from saved evidence; learner can choose a different step.</text>
+
+  <rect x="42" y="510" width="1356" height="190" rx="7" fill="#FBFAF6" stroke="#D6D2C8"/>
+  <text x="64" y="540" class="sans head ink">The coding mentor is the proof loop inside Practice</text>
+  <text x="64" y="563" class="sans tiny muted">Every source of evidence stays labeled; the code tutor never pretends that Judge0 produced a trace it did not.</text>
+  <g>
+    <rect x="64" y="582" width="186" height="76" rx="4" fill="#F7F5EF" stroke="#DEDAD0"/>
+    <text x="80" y="609" class="sans body pine" font-weight="700">Run code</text>
+    <text x="80" y="633" class="sans tiny ink">Judge0 facts + tests</text>
+    <rect x="280" y="582" width="186" height="76" rx="4" fill="#F7F5EF" stroke="#DEDAD0"/>
+    <text x="296" y="609" class="sans body pine" font-weight="700">Diagnose</text>
+    <text x="296" y="633" class="sans tiny ink">Evidence + confidence</text>
+    <rect x="496" y="582" width="186" height="76" rx="4" fill="#F7F5EF" stroke="#DEDAD0"/>
+    <text x="512" y="609" class="sans body pine" font-weight="700">Teach</text>
+    <text x="512" y="633" class="sans tiny ink">Socratic hint, no fix</text>
+    <rect x="712" y="582" width="186" height="76" rx="4" fill="#F7F5EF" stroke="#DEDAD0"/>
+    <text x="728" y="609" class="sans body pine" font-weight="700">Practice</text>
+    <text x="728" y="633" class="sans tiny ink">Target concept, no hints</text>
+    <rect x="928" y="582" width="186" height="76" rx="4" fill="#F7F5EF" stroke="#DEDAD0"/>
+    <text x="944" y="609" class="sans body pine" font-weight="700">Verify</text>
+    <text x="944" y="633" class="sans tiny ink">Solve + concept answer</text>
+    <rect x="1144" y="582" width="230" height="76" rx="4" fill="#E9EFEA" stroke="#B8C9BE"/>
+    <text x="1160" y="609" class="sans body pine" font-weight="700">Update mastery</text>
+    <text x="1160" y="633" class="sans tiny ink">Only if both checks pass</text>
+    <path d="M250 620 L276 620" class="flow"/>
+    <path d="M466 620 L492 620" class="flow"/>
+    <path d="M682 620 L708 620" class="flow"/>
+    <path d="M898 620 L924 620" class="flow"/>
+    <path d="M1114 620 L1140 620" class="flow"/>
+  </g>
+</svg>

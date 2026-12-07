@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T21:38:38+05:30",
+  "title": "Design System: CodeMind AI",
+  "extensions": {
+    "colorMeta": {
+      "learning-paper": {
+        "role": "neutral",
+        "displayName": "Learning Paper",
+        "canonical": "#F3F0E7",
+        "tonalRamp": ["oklch(15% 0.0124 91.5)", "oklch(25% 0.0124 91.5)", "oklch(35% 0.0124 91.5)", "oklch(45% 0.0124 91.5)", "oklch(55% 0.0124 91.5)", "oklch(65% 0.0124 91.5)", "oklch(75% 0.0124 91.5)", "oklch(90% 0.0124 91.5)"]
+      },
+      "clean-surface": {
+        "role": "neutral",
+        "displayName": "Clean Surface",
+        "canonical": "#FBFAF6",
+        "tonalRamp": ["oklch(15% 0.0054 95.1)", "oklch(25% 0.0054 95.1)", "oklch(35% 0.0054 95.1)", "oklch(45% 0.0054 95.1)", "oklch(55% 0.0054 95.1)", "oklch(65% 0.0054 95.1)", "oklch(75% 0.0054 95.1)", "oklch(90% 0.0054 95.1)"]
+      },
+      "library-pine": {
+        "role": "primary",
+        "displayName": "Library Pine",
+        "canonical": "#173D35",
+        "tonalRamp": ["oklch(15% 0.0457 177.5)", "oklch(25% 0.0457 177.5)", "oklch(35% 0.0457 177.5)", "oklch(45% 0.0457 177.5)", "oklch(55% 0.0457 177.5)", "oklch(65% 0.0457 177.5)", "oklch(75% 0.0457 177.5)", "oklch(90% 0.0457 177.5)"]
+      },
+      "annotation-clay": {
+        "role": "secondary",
+        "displayName": "Annotation Clay",
+        "canonical": "#C56645",
+        "tonalRamp": ["oklch(15% 0.1302 39.6)", "oklch(25% 0.1302 39.6)", "oklch(35% 0.1302 39.6)", "oklch(45% 0.1302 39.6)", "oklch(55% 0.1302 39.6)", "oklch(65% 0.1302 39.6)", "oklch(75% 0.1302 39.6)", "oklch(90% 0.1302 39.6)"]
+      },
+      "reading-ink": {
+        "role": "neutral",
+        "displayName": "Reading Ink",
+        "canonical": "#36424A",
+        "tonalRamp": ["oklch(15% 0.0209 237.3)", "oklch(25% 0.0209 237.3)", "oklch(35% 0.0209 237.3)", "oklch(45% 0.0209 237.3)", "oklch(55% 0.0209 237.3)", "oklch(65% 0.0209 237.3)", "oklch(75% 0.0209 237.3)", "oklch(90% 0.0209 237.3)"]
+      },
+      "rule-line": {
+        "role": "neutral",
+        "displayName": "Rule Line",
+        "canonical": "#D6D2C8",
+        "tonalRamp": ["oklch(15% 0.0143 88.7)", "oklch(25% 0.0143 88.7)", "oklch(35% 0.0143 88.7)", "oklch(45% 0.0143 88.7)", "oklch(55% 0.0143 88.7)", "oklch(65% 0.0143 88.7)", "oklch(75% 0.0143 88.7)", "oklch(90% 0.0143 88.7)"]
+      },
+      "confirmed-error": {
+        "role": "error",
+        "displayName": "Confirmed Error",
+        "canonical": "#983D2E",
+        "tonalRamp": ["oklch(15% 0.1256 31.5)", "oklch(25% 0.1256 31.5)", "oklch(35% 0.1256 31.5)", "oklch(45% 0.1256 31.5)", "oklch(55% 0.1256 31.5)", "oklch(65% 0.1256 31.5)", "oklch(75% 0.1256 31.5)", "oklch(90% 0.1256 31.5)"]
+      },
+      "verified-success": {
+        "role": "success",
+        "displayName": "Verified Success",
+        "canonical": "#236447",
+        "tonalRamp": ["oklch(15% 0.0819 161.0)", "oklch(25% 0.0819 161.0)", "oklch(35% 0.0819 161.0)", "oklch(45% 0.0819 161.0)", "oklch(55% 0.0819 161.0)", "oklch(65% 0.0819 161.0)", "oklch(75% 0.0819 161.0)", "oklch(90% 0.0819 161.0)"]
+      },
+      "caution": {
+        "role": "warning",
+        "displayName": "Caution",
+        "canonical": "#775B13",
+        "tonalRamp": ["oklch(15% 0.0920 85.6)", "oklch(25% 0.0920 85.6)", "oklch(35% 0.0920 85.6)", "oklch(45% 0.0920 85.6)", "oklch(55% 0.0920 85.6)", "oklch(65% 0.0920 85.6)", "oklch(75% 0.0920 85.6)", "oklch(90% 0.0920 85.6)"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Editorial Display",
+        "purpose": "Concept and page headings."
+      },
+      "body": {
+        "displayName": "Workspace Sans",
+        "purpose": "Instructions, explanations, and controls."
+      },
+      "code": {
+        "displayName": "Code Mono",
+        "purpose": "Source, line numbers, identifiers, and measured output only."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": []
+  },
+  "narrative": {
+    "northStar": "The Annotated Learning Index",
+    "overview": "CodeMind is a personal CS tutor that teaches from learner materials, explains concepts simply, builds an interactive source-linked concept map, gives practice feedback, identifies knowledge gaps, and recommends a personalized next step—while preserving its evidence-grounded coding mentor. Its premium quality comes from evidence, hierarchy, and consistency, not luxury effects or decorative complexity.\n\nThe approved visual world borrows the warmth of a reader's reference desk and the precision of margin annotations. Keep the learning-product shell recognizable across Learn, Practice, and My Path. The world contributes a warm paper ground, pine-green navigation, restrained clay annotations, a literary display voice, and evidence markers that link explanations to a real source passage, test result, or code line. The concept map is functional learning content, not a motif for the rest of the interface.",
+    "keyCharacteristics": [
+      "Familiar learning-product structure with distinct Learn, Practice, and My Path destinations.",
+      "Confirmed execution facts and suspected misconceptions have visibly different treatments.",
+      "Evidence references lead back to a real study passage, failing test, or source line.",
+      "The concept map supports learning and learner notes without becoming a general-purpose whiteboard.",
+      "Mastery is visually celebrated only after independent verification succeeds."
+    ],
+    "rules": [
+      {
+        "name": "The Evidence Colour Rule",
+        "body": "Clay marks a source reference or annotation; red marks a confirmed execution error; green marks verified success. Never use colour alone to communicate confidence or mastery.",
+        "section": "colors"
+      },
+      {
+        "name": "The Meaningful Mono Rule",
+        "body": "Monospace is for code, identifiers, line numbers, and measured output—not a generic \"technical\" mood.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Workbench Rule",
+        "body": "The editor and evidence surfaces sit in the layout; they do not float as nested cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do make execution evidence visible before the student reads the diagnosis.",
+      "Do label a suspected misconception and its confidence explicitly.",
+      "Do preserve familiar learning, editor, test, button, tab, and navigation affordances.",
+      "Do distinguish cited source facts, code execution facts, hypotheses, and verified mastery in both text and colour.",
+      "Do keep source citations visible beside explanations and map concepts.",
+      "Do treat all visual measurements as provisional until tested in the build window."
+    ],
+    "donts": [
+      "Don't display an unverified hypothesis as a confirmed cause.",
+      "Don't show a complete corrected program as a teaching hint.",
+      "Don't award verified mastery from a hinted solve or encouraging copy.",
+      "Don't style the workspace as a literal library, map, or printed artifact; only the whiteboard contains a functional concept map.",
+      "Don't add pre-kickoff UI mockups or application code."
+    ]
+  }
+}

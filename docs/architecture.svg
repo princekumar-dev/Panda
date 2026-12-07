@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 850" role="img" aria-labelledby="title desc">
+  <title id="title">CodeMind AI learning platform architecture</title>
+  <desc id="desc">The learner web app connects study materials, an interactive concept board, practice and a learning path to one bounded orchestrator. It uses Gemini for structured reasoning, Judge0 for remote code execution, source extraction and OCR for learner materials, and MongoDB for per-user memory.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#6A7772"/></marker>
+    <marker id="pineArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#173D35"/></marker>
+    <style>
+      .sans{font-family:"DM Sans",Arial,sans-serif}.serif{font-family:Georgia,"Times New Roman",serif}
+      .ink{fill:#36424A}.muted{fill:#64716D}.pine{fill:#173D35}.clay{fill:#91452F}
+      .label{font-size:11px;font-weight:700;letter-spacing:1.2px}.head{font-size:18px;font-weight:700}
+      .body{font-size:13px}.tiny{font-size:11px}
+      .panel{fill:#FBFAF6;stroke:#D6D2C8;stroke-width:1.2}.inner{fill:#F7F5EF;stroke:#DEDAD0;stroke-width:1}
+      .flow{fill:none;stroke:#6A7772;stroke-width:1.8;marker-end:url(#arrow)}
+      .flowPine{fill:none;stroke:#173D35;stroke-width:2;marker-end:url(#pineArrow)}
+    </style>
+  </defs>
+  <rect width="1240" height="850" fill="#F3F0E7"/>
+  <text x="40" y="52" class="serif pine" font-size="31" font-weight="600">CodeMind AI</text>
+  <text x="40" y="80" class="sans ink" font-size="15">One personal tutor connects source material, practice, evidence, and verified progress.</text>
+  <line x1="40" y1="101" x2="1200" y2="101" stroke="#D6D2C8"/>
+  <text x="40" y="133" class="sans label pine">LEARNING WEBSITE</text>
+  <text x="377" y="133" class="sans label pine">API + MENTOR ORCHESTRATOR</text>
+  <text x="884" y="133" class="sans label pine">TRUSTED SERVICES</text>
+
+  <rect x="40" y="151" width="300" height="558" rx="8" class="panel"/>
+  <text x="62" y="184" class="sans head ink">Learner workspace</text>
+  <text x="62" y="207" class="sans tiny muted">Next.js · authenticated session</text>
+  <rect x="60" y="225" width="260" height="78" rx="5" class="inner"/>
+  <text x="78" y="251" class="sans body pine" font-weight="700">Learn from materials</text>
+  <text x="78" y="274" class="sans tiny ink">Explain with page/slide citations</text>
+  <rect x="60" y="313" width="260" height="78" rx="5" class="inner"/>
+  <text x="78" y="339" class="sans body pine" font-weight="700">Visualize concepts</text>
+  <text x="78" y="362" class="sans tiny ink">Interactive, source-linked concept map</text>
+  <rect x="60" y="401" width="260" height="78" rx="5" class="inner"/>
+  <text x="78" y="427" class="sans body pine" font-weight="700">Practice</text>
+  <text x="78" y="450" class="sans tiny ink">Questions and Monaco code tasks</text>
+  <rect x="60" y="489" width="260" height="78" rx="5" class="inner"/>
+  <text x="78" y="515" class="sans body pine" font-weight="700">Evidence + feedback</text>
+  <text x="78" y="538" class="sans tiny ink">Cited sources, tests, confidence, hints</text>
+  <rect x="60" y="577" width="260" height="98" rx="5" class="inner"/>
+  <text x="78" y="603" class="sans body pine" font-weight="700">Knowledge gaps + My Path</text>
+  <text x="78" y="626" class="sans tiny ink">Concept state, why this next, review due</text>
+  <text x="78" y="649" class="sans tiny muted">One learner profile across all areas</text>
+
+  <rect x="370" y="151" width="474" height="558" rx="8" class="panel"/>
+  <text x="394" y="184" class="sans head ink">Mentor Orchestrator</text>
+  <text x="394" y="207" class="sans tiny muted">Single agent loop · up to 6 tool actions per turn</text>
+  <rect x="394" y="224" width="426" height="80" rx="5" fill="#E9EFEA" stroke="#B8C9BE"/>
+  <text x="412" y="250" class="sans body pine" font-weight="700">Observe → decide → act → check</text>
+  <text x="412" y="272" class="sans tiny ink">Profile + source context + execution/practice evidence</text>
+  <text x="412" y="290" class="sans tiny ink">Server policy owns citations, hints, and mastery state</text>
+  <text x="394" y="331" class="sans label muted">SPECIALIZED TOOLS</text>
+  <rect x="394" y="346" width="202" height="63" rx="5" class="inner"/>
+  <text x="410" y="371" class="sans body ink" font-weight="700">extract + retrieve</text>
+  <text x="410" y="393" class="sans tiny muted">Source-aware chunks and OCR</text>
+  <rect x="612" y="346" width="208" height="63" rx="5" class="inner"/>
+  <text x="628" y="371" class="sans body ink" font-weight="700">explain + cite</text>
+  <text x="628" y="393" class="sans tiny muted">Validate citations against sources</text>
+  <rect x="394" y="421" width="202" height="63" rx="5" class="inner"/>
+  <text x="410" y="446" class="sans body ink" font-weight="700">build concept map</text>
+  <text x="410" y="468" class="sans tiny muted">Typed graph + source references</text>
+  <rect x="612" y="421" width="208" height="63" rx="5" class="inner"/>
+  <text x="628" y="446" class="sans body ink" font-weight="700">practice + assess gaps</text>
+  <text x="628" y="468" class="sans tiny muted">Outcome evidence + next action</text>
+  <rect x="394" y="496" width="202" height="63" rx="5" class="inner"/>
+  <text x="410" y="521" class="sans body ink" font-weight="700">run + diagnose code</text>
+  <text x="410" y="543" class="sans tiny muted">Judge0 facts + one probe</text>
+  <rect x="612" y="496" width="208" height="63" rx="5" class="inner"/>
+  <text x="628" y="521" class="sans body ink" font-weight="700">teach + verify</text>
+  <text x="628" y="543" class="sans tiny muted">No-hint solve + concept check</text>
+  <rect x="394" y="571" width="426" height="78" rx="5" fill="#F8EEE9" stroke="#E3C5B7"/>
+  <text x="412" y="597" class="sans body clay" font-weight="700">Guardrails + observability</text>
+  <text x="412" y="619" class="sans tiny ink">Schema validation · solution-leak check · runId · quota budget</text>
+  <text x="412" y="638" class="sans tiny ink">Only server policy can mark mastery verified</text>
+  <text x="394" y="682" class="sans tiny muted">Target ≤3 Gemini calls/turn · ≤2 Judge0 calls/attempt</text>
+
+  <rect x="874" y="151" width="326" height="558" rx="8" class="panel"/>
+  <text x="898" y="184" class="sans head ink">Execution · materials · memory</text>
+  <rect x="896" y="216" width="282" height="91" rx="5" class="inner"/>
+  <text x="916" y="243" class="sans body pine" font-weight="700">Judge0</text>
+  <text x="916" y="265" class="sans tiny ink">Remote code execution · tests · stderr</text>
+  <text x="916" y="286" class="sans tiny muted">No production local subprocess</text>
+  <rect x="896" y="317" width="282" height="91" rx="5" class="inner"/>
+  <text x="916" y="344" class="sans body pine" font-weight="700">Material extraction + OCR</text>
+  <text x="916" y="366" class="sans tiny ink">TXT/MD · PDF · DOCX/PPTX · PNG/JPEG</text>
+  <text x="916" y="387" class="sans tiny muted">Originals removed after extraction</text>
+  <rect x="896" y="418" width="282" height="91" rx="5" class="inner"/>
+  <text x="916" y="445" class="sans body pine" font-weight="700">Gemini wrapper</text>
+  <text x="916" y="467" class="sans tiny ink">Grounded explanation · maps · questions</text>
+  <text x="916" y="488" class="sans tiny muted">Structured output · cache · free-tier budget</text>
+  <rect x="896" y="519" width="282" height="91" rx="5" class="inner"/>
+  <text x="916" y="546" class="sans body pine" font-weight="700">MongoDB Atlas</text>
+  <text x="916" y="568" class="sans tiny ink">Profiles · source chunks · graph · attempts</text>
+  <text x="916" y="589" class="sans tiny muted">Per-user ownership and deletion path</text>
+  <rect x="896" y="620" width="282" height="58" rx="5" fill="#E9EFEA" stroke="#B8C9BE"/>
+  <text x="916" y="646" class="sans body pine" font-weight="700">SSE + run logs</text>
+  <text x="916" y="666" class="sans tiny ink">Progress, events, failures, usage</text>
+
+  <path d="M340 270 L370 270" class="flowPine"/>
+  <text x="342" y="253" class="sans tiny muted">learner action</text>
+  <path d="M370 606 L340 606" class="flow"/>
+  <text x="342" y="590" class="sans tiny muted">typed updates</text>
+  <path d="M844 260 L874 260" class="flow"/>
+  <path d="M844 360 L874 360" class="flow"/>
+  <path d="M844 462 L874 462" class="flow"/>
+  <path d="M844 562 L874 562" class="flow"/>
+  <text x="846" y="244" class="sans tiny muted">execute</text>
+  <text x="846" y="344" class="sans tiny muted">extract</text>
+  <text x="846" y="446" class="sans tiny muted">reason</text>
+  <text x="846" y="546" class="sans tiny muted">persist</text>
+
+  <rect x="40" y="744" width="1160" height="70" rx="6" fill="#173D35"/>
+  <text x="64" y="773" class="sans" fill="#FBFAF6" font-size="14" font-weight="700">Shared learning spine</text>
+  <text x="64" y="797" class="sans" fill="#E5ECE6" font-size="13">Learner → source → concept → evidence → practice → mastery → next action</text>
+  <text x="1176" y="773" class="sans" fill="#E5ECE6" font-size="11" text-anchor="end">Secrets stay server-side.</text>
+</svg>
